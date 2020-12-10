@@ -1,6 +1,4 @@
 You can use holograms with the [Holographic Displays](https://dev.bukkit.org/projects/holographic-displays) plugin.
-![](https://imgur.com/a/UhdW1Qx)
-
 ## Attributes
 |Attribute|Aliases|Description|Default|
 | ------------------- | ------------------- | ------------------- | ------------------- |

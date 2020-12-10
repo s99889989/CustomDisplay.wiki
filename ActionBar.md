@@ -24,5 +24,4 @@ MMOCoreActionBarDisplay:
 MMOCoreActionBarDisplay-Time:
   Action:
   - ActionBar[m={cd_mmocore_actionbar}]
-
 ```

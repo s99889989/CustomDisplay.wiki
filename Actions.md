@@ -1,8 +1,6 @@
 The settings are related to actions. 
 
-You can create multiple configuration files yourself.
-
-
+_You can create multiple configuration files yourself._
 |Actions|Description|
 |-------------------|-------------------|
 |[Action](https://github.com/s99889989/CustomDisplay/wiki/Action)|Can trigger other action lists|

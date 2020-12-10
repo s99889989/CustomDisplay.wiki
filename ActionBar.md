@@ -5,5 +5,24 @@ Display a content in Action Bar (above the inventory)
 |Function|FC|The holographic display function to be used|None|
 ## Examples
 ```yaml
-- ActionBar[m=%player_health%/%player_max_health%,&player_health_proportion&,%mmocore_mana%/%mmocore_stat_max_mana%,&player_mana_proportion&]
+#持續顯示動態欄
+#The dynamic bar is continuously displayed.
+#-------------------------------------------------------------------------#
+ActionBarDisplay:
+  Action:
+  - Loop[onTime=ActionBarDisplay-Time;period=40;duration=unlimited]
+ActionBarDisplay-Time:
+  Action:
+  - ActionBar[m=&player_health_now&/%player_max_health%&player_health_proportion&%mmocore_mana%/%mmocore_stat_max_mana%&player_mana_proportion&]
+
+#顯示MMOCore技能狀態攔.
+#Display the MMOCore skill status bar.
+#-------------------------------------------------------------------------#
+MMOCoreActionBarDisplay:
+  Action:
+  - Loop[onTime=MMOCoreActionBarDisplay-Time;period=40;duration=unlimited]
+MMOCoreActionBarDisplay-Time:
+  Action:
+  - ActionBar[m={cd_mmocore_actionbar}]
+
 ```

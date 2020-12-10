@@ -6,4 +6,5 @@
 *  [Loop](https://github.com/s99889989/CustomDisplay/wiki/Loop)
 *  [Hologram](https://github.com/s99889989/CustomDisplay/wiki/Hologram)
 *  [BossBar](https://github.com/s99889989/CustomDisplay/wiki/BossBar)
+*  [Title](https://github.com/s99889989/CustomDisplay/wiki/Title)
 ## [Target](https://github.com/s99889989/CustomDisplay/wiki/Target)

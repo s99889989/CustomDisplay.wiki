@@ -1,8 +1,7 @@
-**Command**
-***
-Reload the Plugin:
+### **Command**
+At the moment, there is only one command:
 
 `/customdisplay reload`
 or
-`/cd reload`
+`/cd reload` - Reload the Plugin
 

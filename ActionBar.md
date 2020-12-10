@@ -2,7 +2,7 @@ Display a content in Action Bar (above the inventory)
 ## Attributes
 |Attribute|Aliases|Description|Default|
 | ------------------- | ------------------- | ------------------- | ------------------- |
-|Function|FC|The holographic display function to be used|None|
+|Message|m|Content|None|
 ## Examples
 ```yaml
 #持續顯示動態欄

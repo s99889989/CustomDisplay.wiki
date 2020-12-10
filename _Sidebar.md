@@ -11,4 +11,4 @@
 *  [Sound](https://github.com/s99889989/CustomDisplay/wiki/Sound)
 *  [Title](https://github.com/s99889989/CustomDisplay/wiki/Title)
 ## [Triggers](https://github.com/s99889989/CustomDisplay/wiki/Triggers)
-## [Target](https://github.com/s99889989/CustomDisplay/wiki/Target)
+## [Targets](https://github.com/s99889989/CustomDisplay/wiki/Targets)

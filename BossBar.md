@@ -2,8 +2,8 @@ Display a content in Boss Bar
 ## Attributes
 |Attribute|Aliases|Description|Default|
 | ------------------- | ------------------- | ------------------- | ------------------- |
-|Function|FC|BossBar function to be used|None|
-|Message|M|Set the title of the current BossBar|None|
+|Function|fc|BossBar function to be used|None|
+|Message|m|Set the title of the current BossBar|None|
 |Style||<p>Set the style of this BossBar<br>[SOLID, SEGMENTED_6, SEGMENTED_10, SEGMENTED_12, SEGMENTED_20]</p>|SOLID|
 |Color||<p>Set the color of this BossBar<br>[BLUE, GREEN, PINK, PURPLE, RED, WHITE, YELLOW]</p>|BLUE|
 |Progress||Set the progress of the BossBar. This parameter must be between 1.0 (full) and 0.0 (empty)|0.0|

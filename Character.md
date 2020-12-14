@@ -12,7 +12,7 @@ _You can create multiple configuration files yourself._
 |Decimal|DEC|Returns only Decimal numbers|
 |Conver||Converts to the specified value|
 |ConverAll||Converts to the specified value, if they are the same|
-|converContains||Converts to the value, if it has the specified character|
+|converContains||If there is a certain keyword, the entire content will be converted|
 
 ## Examples
 ```yaml

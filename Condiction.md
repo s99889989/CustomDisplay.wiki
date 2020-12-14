@@ -4,7 +4,7 @@
 |Location|Location|
 |Compare|Compare|
 |EntityType|Entity type|
-|EntityTypeList|List of entity types|
+|[EntityTypeList](https://github.com/s99889989/CustomDisplay/wiki/EntityTypeList)|List of entity types|
 |Biome|Biome|
 |Pose|The actions of creatures|
 |World|In the world|

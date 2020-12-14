@@ -8,10 +8,10 @@ _You can create multiple configuration files yourself._
 |-------------------|-------------------|-------------------|
 |CustomCharacter|CC|Converts if the content has any space reserved for CustomDisplay|
 |Placeholder|PAPI|Converts a PlaceHolderAPI value|
-|Math||Converts a PlaceHolderAPI value to use in mathematical formulas(Use only mathematical characterss).|
+|Math||Converts a PlaceHolderAPI value to use in mathematical formulas(Use only mathematical characterss)|
 |Decimal|DEC|Returns only Decimal numbers|
 |Conver||Converts to the specified value|
-|ConverAll||Converts to the specified value, if they are the same|
+|ConverAll||If the keyword is equal to the value entered, the content will be converted|
 |converContains||If there is a certain keyword, the entire content will be converted|
 
 ## Examples

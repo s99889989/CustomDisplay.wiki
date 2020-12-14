@@ -12,5 +12,6 @@
 *  [Title](https://github.com/s99889989/CustomDisplay/wiki/Title)
 ## [Triggers](https://github.com/s99889989/CustomDisplay/wiki/Triggers)
 ## [Targets](https://github.com/s99889989/CustomDisplay/wiki/Targets)
+## [Condictions](https://github.com/s99889989/CustomDisplay/wiki/Condictions)
 ## [Character](https://github.com/s99889989/CustomDisplay/wiki/Character)
 *  [PlaceHolders](https://github.com/s99889989/CustomDisplay/wiki/PlaceHolders)

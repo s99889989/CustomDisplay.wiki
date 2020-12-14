@@ -5,7 +5,7 @@ The System folder is set to display some that cannot be used in PlaceholderAPI.
 _You can create multiple configuration files yourself._
 
 |Actions|Aliases|Description|
-|-------------------|-------------------|
+|-------------------|-------------------|-------------------|
 |CustomCharacter|CC|Converts if the content has any space reserved for CustomDisplay|
 |Placeholder|PAPI|Converts a PlaceHolderAPI value|
 |Math||Converts a PlaceHolderAPI value to use in mathematical formulas(Use only mathematical characterss).|
